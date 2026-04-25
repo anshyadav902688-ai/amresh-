@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Educational  psychology Memory game project </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 Memory games educational psychology project</h1>
+
+<div class="menu">
+  <button onclick="showGame('memory')">🧠 Memory</button>
+  <button onclick="showGame('guess')">🔢 Guess</button>
+  <button onclick="showGame('reaction')">⚡ Reaction</button>
+</div>
+
+<div id="scoreBoard">🏆 Best Score: <span id="highScore">0</span></div>
+
+<!-- MEMORY -->
+<div id="memory" class="game">
+  <button onclick="startMemory()">Start Memory</button>
+  <div id="board" class="board"></div>
+</div>
+
+<!-- GUESS -->
+<div id="guess" class="game hidden">
+  <input type="number" id="guessInput" placeholder="1-100">
+  <button onclick="checkGuess()">Guess</button>
+  <p id="guessResult"></p>
+</div>
+
+<!-- REACTION -->
+<div id="reaction" class="game hidden">
+  <div id="reactionBox">Wait...</div>
+  <p id="reactionResult"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
